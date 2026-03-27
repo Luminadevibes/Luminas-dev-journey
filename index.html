@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Adeyi Mary Mayomikun — DevOps & Cybersecurity Student</title>
+  <meta name="description" content="Portfolio of Adeyi Mary Mayomikun — DevOps and Cybersecurity Student at LionTech Academy Canada. Seeking internships and collaboration." />
+  <style>
+    :root{
+      --bg:#f6f9fb;--card:#ffffff;--muted:#6b7280;--accent:#3757ff;--accent-2:#06b6d4;
+      --radius:12px;--shadow:0 8px 30px rgba(15,23,42,0.06);--max-w:1100px;
+      font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth} body{margin:0;background:linear-gradient(180deg,#fbfeff,var(--bg));color:#071029;line-height:1.5}
+    .container{max-width:var(--max-w);margin:0 auto;padding:1.5rem}
+
+    /* Header / Nav */
+    header{position:sticky;top:0;background:rgba(255,255,255,0.7);backdrop-filter:blur(6px);border-bottom:1px solid rgba(7,16,41,0.04);z-index:40}
+    .nav{max-width:var(--max-w);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0.7rem 1rem;gap:1rem}
+    .brand{display:flex;gap:0.75rem;align-items:center;text-decoration:none;color:inherit}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;display:grid;place-items:center;font-weight:800;box-shadow:0 8px 24px rgba(55,87,255,0.12)}
+    nav ul{display:flex;gap:0.8rem;list-style:none;margin:0;padding:0}
+    nav a{color:var(--muted);text-decoration:none;padding:0.5rem 0.65rem;border-radius:8px;font-weight:700}
+    nav a:hover{color:var(--accent);transform:translateY(-2px)}
+    .cta{background:var(--accent);color:#fff;padding:0.5rem 0.9rem;border-radius:10px;text-decoration:none;font-weight:800;box-shadow:0 10px 30px rgba(55,87,255,0.12)}
+    .hamburger{display:none;background:none;border:0;padding:0.25rem;border-radius:8px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:1.25rem;align-items:center;padding:2.25rem 0}
+    .card{background:var(--card);padding:1.5rem;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid rgba(7,16,41,0.03)}
+    .eyebrow{display:inline-block;background:rgba(55,87,255,0.08);color:var(--accent);padding:0.25rem 0.6rem;border-radius:999px;font-weight:800;font-size:0.85rem}
+    h1{margin:0.6rem 0 0;font-size:1.9rem}
+    h2{margin:0.35rem 0 1rem;font-size:1rem;color:var(--muted);font-weight:700}
+    .tagline{margin:0.25rem 0 1rem;color:#071029;opacity:0.9}
+    .actions{display:flex;gap:0.6rem;flex-wrap:wrap}
+
+    .profile{display:flex;flex-direction:column;align-items:center;gap:0.6rem;text-align:center}
+    .avatar{width:92px;height:92px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.1rem;box-shadow:0 12px 30px rgba(55,87,255,0.12)}
+
+    /* Sections */
+    section{padding:2rem 0}
+    .section-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem}
+    .muted{color:var(--muted)}
+
+    /* Layouts */
+    .two-col{display:grid;grid-template-columns:1fr 340px;gap:1rem}
+    .skills{display:flex;flex-wrap:wrap;gap:0.7rem}
+    .skill{padding:0.55rem 0.8rem;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfeff);border:1px solid rgba(7,16,41,0.03);font-weight:800;color:#071029;min-width:160px;display:flex;align-items:center;gap:0.6rem;transition:transform .18s ease,box-shadow .18s ease}
+    .skill:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(7,16,41,0.06)}
+
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .project{padding:1rem;border-radius:12px;background:var(--card);box-shadow:0 10px 28px rgba(7,16,41,0.04);border:1px solid rgba(7,16,41,0.03);transition:transform .18s ease}
+    .project:hover{transform:translateY(-8px)}
+    .chip{display:inline-block;background:rgba(55,87,255,0.08);color:var(--accent);padding:0.25rem 0.5rem;border-radius:999px;font-weight:800;font-size:0.85rem}
+
+    .timeline{display:flex;flex-direction:column;gap:0.9rem;padding-left:1rem;border-left:2px dashed rgba(7,16,41,0.04)}
+    .step{background:linear-gradient(180deg,#fff,#fbfdff);padding:0.9rem;border-radius:10px;border:1px solid rgba(7,16,41,0.03);position:relative}
+    .step::before{content:"";position:absolute;left:-36px;top:calc(50% - 8px);width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 8px 20px rgba(55,87,255,0.12)}
+
+    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:1rem}
+    form input, form textarea{width:100%;padding:0.6rem;border-radius:8px;border:1px solid rgba(7,16,41,0.06)}
+    .contact-info{display:flex;flex-direction:column;gap:0.6rem}
+
+    footer{padding:1.25rem 0;border-top:1px solid rgba(7,16,41,0.03);color:var(--muted);font-weight:700}
+
+    /* Mobile */
+    @media (max-width:980px){
+      .hero,.two-col{grid-template-columns:1fr}
+      .projects{grid-template-columns:repeat(2,1fr)}
+      nav{display:none} .hamburger{display:inline-flex}
+    }
+    @media (max-width:640px){
+      .projects{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      .avatar{width:76px;height:76px}
+      .nav{padding:0.6rem}
+    }
+
+    /* Mobile menu */
+    .mobile{position:fixed;inset:0;display:none;background:rgba(7,16,41,0.5);align-items:flex-start;padding-top:5rem;z-index:60}
+    .mobile.open{display:flex}
+    .mobile .panel{margin:0 auto;background:var(--card);width:92%;max-width:420px;border-radius:12px;padding:1rem;box-shadow:0 30px 80px rgba(7,16,41,0.3)}
+    .mobile a{display:block;padding:0.85rem;border-radius:8px;color:var(--muted);text-decoration:none;font-weight:800}
+    .mobile a:hover{background:rgba(55,87,255,0.06);color:var(--accent)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="Home">
+        <div class="logo">AM</div>
+        <div style="line-height:1">
+          <div style="font-weight:900">Adeyi Mary</div>
+          <div class="muted" style="font-size:0.85rem;margin-top:2px">DevOps & Cybersecurity Student</div>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li style="display:inline"><a href="#about">About</a></li>
+          <li style="display:inline"><a href="#skills">Skills</a></li>
+          <li style="display:inline"><a href="#projects">Projects</a></li>
+          <li style="display:inline"><a href="#journey">Journey</a></li>
+          <li style="display:inline"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div style="display:flex;gap:0.6rem;align-items:center">
+        <a class="cta" href="#contact">Get in touch</a>
+        <button class="hamburger" id="hambtn" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="width:26px;height:26px;color:var(--muted)"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="card">
+        <span class="eyebrow">LionTech Academy • Student</span>
+        <h1 id="hero-title">Adeyi Mary Mayomikun</h1>
+        <h2>DevOps & Cybersecurity Student at LionTech Academy Canada</h2>
+        <p class="tagline">Building reliable infrastructure and secure systems through automation, IaC, and hands‑on labs. Seeking internships and collaboration.</p>
+        <div class="actions">
+          <a class="cta" href="#projects">View Projects</a>
+          <a class="cta" href="#journey" style="background:transparent;color:var(--accent);border:1px solid rgba(7,16,41,0.06)">Learning Journey</a>
+        </div>
+      </div>
+
+      <aside class="card profile" aria-label="Profile summary">
+        <div class="avatar">AM</div>
+        <div style="font-weight:900">Adeyi Mary Mayomikun</div>
+        <div class="muted" style="font-size:0.95rem">DevOps & Cybersecurity Student — LionTech Academy Canada</div>
+        <div style="display:flex;gap:0.6rem;margin-top:0.6rem;width:100%">
+          <div style="flex:1;background:linear-gradient(180deg,#fff,#fbfdff);padding:0.6rem;border-radius:10px;border:1px solid rgba(7,16,41,0.03);font-weight:800">CI/CD</div>
+          <div style="flex:1;background:linear-gradient(180deg,#fff,#fbfdff);padding:0.6rem;border-radius:10px;border:1px solid rgba(7,16,41,0.03);font-weight:800">IaC</div>
+        </div>
+        <div class="muted" style="font-size:0.9rem;margin-top:0.6rem">Open to internships, mentorship, and collaborative projects.</div>
+      </aside>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <div>
+          <h3 id="about-title" style="margin:0">About Me</h3>
+          <div class="muted" style="margin-top:6px">Who I am and what I'm learning</div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <p class="muted" style="margin:0">I am a DevOps and Cybersecurity student at LionTech Academy Canada focused on automation, reproducible infrastructure, and solid security fundamentals. I enjoy building CI/CD pipelines, exploring Infrastructure as Code, and hardening Linux systems.</p>
+          <ul style="margin-top:0.9rem;color:var(--muted)">
+            <li>Hands‑on: Git, Linux, Docker</li>
+            <li>Learning: Terraform, GitHub Actions, Ansible</li>
+            <li>Exploring: network basics, system hardening</li>
+          </ul>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:0.8rem">
+          <div class="card">
+            <strong>Goal</strong>
+            <div class="muted" style="margin-top:0.4rem">Secure an internship to apply automation and security practices on real projects.</div>
+          </div>
+          <div class="card">
+            <strong>Current Focus</strong>
+            <div class="muted" style="margin-top:0.4rem">CI/CD pipelines, IaC, Linux security, and networking fundamentals.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <div>
+          <h3 id="skills-title" style="margin:0">Skills</h3>
+          <div class="muted" style="margin-top:6px">Core tools and fundamentals</div>
+        </div>
+      </div>
+
+      <div class="skills">
+        <div class="skill">🔧 Git</div>
+        <div class="skill">🐙 GitHub</div>
+        <div class="skill">🐧 Linux</div>
+        <div class="skill">🌐 Networking Basics</div>
+        <div class="skill">🔐 Cybersecurity Fundamentals</div>
+        <div class="skill">⚙️ DevOps Tools (CI/CD, IaC, Containers)</div>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div>
+          <h3 id="projects-title" style="margin:0">Projects</h3>
+          <div class="muted" style="margin-top:6px">Placeholder cards to showcase hands‑on work</div>
+        </div>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <h4 style="margin:0 0 0.5rem">CI/CD Pipeline (Placeholder)</h4>
+          <p class="muted" style="margin:0 0 0.6rem">Automated build, test and deploy using GitHub Actions, with container builds and staging deploys.</p>
+          <div><span class="chip">GitHub Actions</span> <span class="chip">Docker</span></div>
+        </article>
+
+        <article class="project">
+          <h4 style="margin:0 0 0.5rem">IaC Terraform (Placeholder)</h4>
+          <p class="muted" style="margin:0 0 0.6rem">Modular Terraform setup for provisioning cloud resources and managing state securely.</p>
+          <div><span class="chip">Terraform</span> <span class="chip">IaC</span></div>
+        </article>
+
+        <article class="project">
+          <h4 style="margin:0 0 0.5rem">Linux Hardening Lab (Placeholder)</h4>
+          <p class="muted" style="margin:0 0 0.6rem">Scripts and notes for baseline hardening, user management and basic auditing.</p>
+          <div><span class="chip">Linux</span> <span class="chip">Security</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="journey" aria-labelledby="journey-title">
+      <div class="section-head">
+        <div>
+          <h3 id="journey-title" style="margin:0">Learning Journey</h3>
+          <div class="muted" style="margin-top:6px">Progress and milestones</div>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="step">
+          <small class="muted">2024 — Present</small>
+          <strong>DevOps & Cybersecurity Program</strong>
+          <div class="muted" style="margin-top:6px">Enrolled at LionTech Academy Canada: focus on CI/CD, Linux, networking and security fundamentals.</div>
+        </div>
+
+        <div class="step">
+          <small class="muted">2024</small>
+          <strong>Initial Projects & Labs</strong>
+          <div class="muted" style="margin-top:6px">Completed labs in containerization, automation scripts and Git workflows.</div>
+        </div>
+
+        <div class="step">
+          <small class="muted">2023</small>
+          <strong>Foundations</strong>
+          <div class="muted" style="margin-top:6px">Self-study in Linux and networking; small GitHub contributions and practice exercises.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="section-head">
+        <div>
+          <h3 id="contact-title" style="margin:0">Contact</h3>
+          <div class="muted" style="margin-top:6px">Email, LinkedIn and GitHub placeholders</div>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <form onsubmit="event.preventDefault();alert('Contact form placeholder — use email below.');" aria-label="Contact form">
+            <div style="display:flex;flex-direction:column;gap:0.6rem">
+              <label style="font-weight:800">Name</label>
+              <input type="text" placeholder="Your name" required>
+              <label style="font-weight:800">Message</label>
+              <textarea rows="4" placeholder="Short message" required></textarea>
+              <div style="display:flex;gap:0.6rem">
+                <button class="cta" type="submit" style="border:none">Send</button>
+                <button type="reset" class="cta" style="background:#fff;color:var(--accent);border:1px solid rgba(7,16,41,0.06)">Reset</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card contact-info">
+          <div>
+            <h4 style="margin:0 0 0.4rem">Contact Info</h4>
+            <div class="muted">Email: <a href="mailto:adeyi.mary@example.com" style="color:var(--accent);font-weight:800;margin-left:6px">adeyi.mary@example.com</a></div>
+            <div class="muted" style="margin-top:0.4rem">LinkedIn: <a href="#" style="color:var(--accent);font-weight:800;margin-left:6px">linkedin.com/in/adeyi-mary</a></div>
+            <div class="muted" style="margin-top:0.4rem">GitHub: <a href="#" style="color:var(--accent);font-weight:800;margin-left:6px">github.com/adeyi-mary</a></div>
+          </div>
+
+          <div style="margin-top:0.6rem">
+            <strong>Availability</strong>
+            <div class="muted" style="margin-top:6px">Open to internships, remote or hybrid collaboration.</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <div>© <span id="year"></span> Adeyi Mary Mayomikun. All rights reserved.</div>
+      <div style="display:flex;gap:0.9rem"><a href="#" class="muted" style="text-decoration:none">Privacy</a><a href="#" class="muted" style="text-decoration:none">Terms</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile" id="mobileNav" aria-hidden="true">
+    <div class="panel" role="dialog" aria-label="Mobile menu">
+      <a href="#home" onclick="closeMobile()">Home</a>
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#skills" onclick="closeMobile()">Skills</a>
+      <a href="#projects" onclick="closeMobile()">Projects</a>
+      <a href="#journey" onclick="closeMobile()">Journey</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+      <div style="margin-top:0.6rem"><a class="cta" href="#contact" onclick="closeMobile()" style="display:block;text-align:center">Contact</a></div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile nav
+    const hambtn = document.getElementById('hambtn'), mobile = document.getElementById('mobileNav');
+    hambtn.addEventListener('click', ()=>{ mobile.classList.toggle('open'); mobile.setAttribute('aria-hidden', !mobile.classList.contains('open')) });
+    function closeMobile(){ mobile.classList.remove('open'); mobile.setAttribute('aria-hidden','true') }
+
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Offset anchors for sticky header
+    (function(){
+      const headerH = document.querySelector('header').offsetHeight + 8;
+      function offset(){ if(location.hash) window.scrollBy(0, -headerH) }
+      window.addEventListener('hashchange', offset); window.addEventListener('load', offset);
+    })();
+  </script>
+</body>
+</html>
